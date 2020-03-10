@@ -1,0 +1,1 @@
+Notre choix pour la création du backend se porte sur le Node.js et pour le frontend, React.
