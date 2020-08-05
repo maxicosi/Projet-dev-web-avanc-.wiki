@@ -1,8 +1,7 @@
 # Bienvenue sur le Wiki de notre projet : 
 ## Noob Cooking
-* Ce projet est la résultat de la collaboration de Raphaël De Mal, Maxime De Cock et Arno Godart.
+* Ce projet est réalisé par Arno Godart.
 ## Technologies
-
-![Node](https://cdn2.nextinpact.com/images/bd/wide-linked-media/11793.jpg)
+*D'abord parti sur du React, je me suis rendu compte que ce n'était pas la technologie la plus appropriée pour le type de site web que je veux développer. En effet, je me suis dirigé vers un site élaboré principalement en PHP, utilisant le framework Bootrstrap ainsi qu'un système de gestion de base de données SQL.
 
 ![Bootstrap](https://www.web-eau.net/images/easyblog_images/bootstrap.jpg)
